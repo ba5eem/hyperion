@@ -1,13 +1,28 @@
-# hyperion
-branches consist of open-source lib testing & proof of concept with notes to help getting started
+# Hyperion
 
+A branch-organized sandbox of open-source library experiments, mini-games, and JavaScript/Canvas/Three.js proofs of concept.
 
-## 2019 branches
+## Branches
 
+### 2019
+| Branch | Description | Stack |
+| :--- | :--- | :--- |
+| [`threeVerts`](https://github.com/ba5eem/hyperion/tree/threeVerts) | 3D geometry constructed directly from vertices | Three.js, JavaScript |
 
+### 2017
+| Branch | Description | Stack |
+| :--- | :--- | :--- |
+| [`charlieGame`](https://github.com/ba5eem/hyperion/tree/charlieGame) | Birthday mini-game built with Phaser | Phaser, HTML5 |
+| [`canvasCircleAnimation`](https://github.com/ba5eem/hyperion/tree/canvasCircleAnimation) | Interactive canvas circles that track mouse movement and dynamically scale radius | HTML5 Canvas, JS |
+| [`methodSearch`](https://github.com/ba5eem/hyperion/tree/methodSearch) | Interactive quiz & reference tool for learning JavaScript array methods | HTML, CSS, JS |
+| [`paddleGame`](https://github.com/ba5eem/hyperion/tree/paddleGame) | Brick-breaker style HTML5 paddle game | HTML5 Canvas, JS |
 
-## 2017 branches
-    - charlieGame: Game built in Phaser for his birthday
-    - canvasCirlcAnimation: Track mouse and adjust radius
-    - methodSearch: Array learning and quiz
-    - paddleGame: Canvas paddle game built
+## Usage
+
+```bash
+git clone https://github.com/ba5eem/hyperion.git
+cd hyperion
+git checkout <branch-name>
+```
+
+Open `index.html` in your browser (or serve locally with `npx serve .`).
